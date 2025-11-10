@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             xmlns:ViewModels="clr-namespace:Memo.ViewModels"
+             x:Class="Memo.Views.AboutPage"
+             Title="AboutPage"
+             x:DataType= "ViewModels:AboutViewModel"
+             BackgroundImageSource="C:\Users\Peggy Bong\source\repos\Memo\Memo\Resources\Images\bgbg.jpg">
+    <ContentPage.BindingContext>
+        <ViewModels:AboutViewModel />
+    </ContentPage.BindingContext>
+    <VerticalStackLayout Spacing="10" Margin="10">
+        <HorizontalStackLayout Spacing="10">
+            <Image Source="C:\Users\Peggy Bong\source\repos\Memo\Memo\Resources\Images\icon.jpg"
+                   SemanticProperties.Description="Welcomeeeeee!"
+                   HeightRequest="100" />
+            <Label FontSize="22" FontAttributes="Bold" Text="Version" VerticalOptions="End" />
+            <Label FontSize="22" Text="1.12" VerticalOptions="End" />
+        </HorizontalStackLayout>
+
+        <Label Text="Thanks for downloading Memo. Don't hesitate to click the button if you encounter problems! ^^ " />
+        <Button Text="Learn more..." Command="{Binding ShowMoreInfoCommand}" />
+    </VerticalStackLayout>
+
+</ContentPage>
